@@ -28,3 +28,11 @@
 ## 输出检查
 
 选择不存在的新目录，图片依次命名为 view_01.png、view_02.png 等。shots.json 记录数值机位及相机矩阵，不保存输入路径、原配置或模型标识。检查点按输入顺序编号，uv_top_left 以左上角为原点。in_frame 只检查视锥和裁剪范围，需查看实际图像判断遮挡。玻璃透明处理与灯光仅供构图判断。机位数据和图像仍可能透露空间信息，分享前另行检查。
+
+## 运行
+
+在技能目录打开终端，将尖括号和其中的提示替换为实际路径。Blender 未加入系统搜索路径时使用其可执行文件位置。
+
+```text
+blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P scripts/shot_batch.py -- "<配置文件>" --out "<新输出目录>"
+```

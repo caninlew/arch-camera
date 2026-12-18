@@ -1,0 +1,4 @@
+interface:
+  display_name: "建筑摄影与视觉表现 2.0"
+  short_description: "从设计意图推导机位、光影和材质，制作多视角画面并诊断失真"
+  default_prompt: "用 $arch-camera 根据实际空间和用途选择机位、光线与材质，制作并复核画面。"

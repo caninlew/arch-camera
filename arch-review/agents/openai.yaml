@@ -1,0 +1,4 @@
+interface:
+  display_name: "建筑成果独立审核"
+  short_description: "独立核对建筑图纸、模型与效果图，定位跨图矛盾并按版本复验"
+  default_prompt: "用 $arch-review 独立核对本次成果和设计依据，按位置指出影响交付的问题与复验方法。"
